@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Add New Product</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: url('https://source.unsplash.com/1600x900/?product,store') no-repeat center center fixed;
+        background-size: cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .form-container {
+        background: rgba(255, 255, 255, 0.9);
+        padding: 40px 30px;
+        border-radius: 16px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        max-width: 400px;
+        width: 100%;
+    }
+    .form-container h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        color: #333;
+    }
+    .form-container label {
+        display: block;
+        margin: 10px 0 5px;
+        font-weight: 600;
+        color: #333;
+    }
+    .form-container input[type="text"] {
+        width: 100%;
+        padding: 10px 14px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        transition: border-color 0.3s ease;
+    }
+    .form-container input[type="text"]:focus {
+        border-color: #0077ff;
+        outline: none;
+    }
+    .form-container input[type="submit"] {
+        width: 100%;
+        padding: 12px 0;
+        border: none;
+        border-radius: 30px;
+        background: linear-gradient(45deg, #0072ff, #00c6ff);
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+    .form-container input[type="submit"]:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(0, 198, 255, 0.5);
+    }
+</style>
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Add New Product</h2>
+    <form action="product" method="post">
+        <label for="code">Product Code:</label>
+        <input type="text" id="code" name="code" required>
+
+        <label for="name">Product Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="price">Product Price:</label>
+        <input type="text" id="price" name="price" required>
+
+        <label for="stock">Product Stock:</label>
+        <input type="text" id="stock" name="stock" required>
+
+        <input type="submit" value="Submit">
+    </form>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Registration Successful</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+    }
+    .container {
+        background: white;
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        text-align: center;
+    }
+    .container h1 {
+        color: #333;
+        margin-bottom: 20px;
+    }
+    form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    input[type="text"], input[type="password"] {
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        outline: none;
+        font-size: 16px;
+        transition: border-color 0.3s;
+    }
+    input[type="text"]:focus, input[type="password"]:focus {
+        border-color: #0077ff;
+    }
+    input[type="submit"] {
+        background: #0077ff;
+        color: white;
+        border: none;
+        padding: 12px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    input[type="submit"]:hover {
+        background: #005ec2;
+    }
+    .new-customer {
+        margin-top: 20px;
+    }
+    .new-customer button {
+        background: #28a745;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-size: 16px;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+    .new-customer button:hover {
+        background: #1e7e34;
+    }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Registration Successful!</h1>
+    <h1>Customer Login</h1>
+    <form action="customerlogin" method="post">
+        <input type="text" name="uname" placeholder="User Name">
+        <input type="text" name="password" placeholder="Password">
+        <input type="submit" value="Login">
+    </form>
+    <div class="new-customer">
+        <a href="customerRegister.html">
+            <button>New Customer</button>
+        </a>
+    </div>
+</div>
+</body>
+</html>
